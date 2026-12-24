@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" width="112" height="112" alt="The logo of antwire">
+</p>
+
 # antwire
 
 `antwire` is a small encrypted network that lives in your terminal. Every
