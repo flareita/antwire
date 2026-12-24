@@ -12,8 +12,7 @@ not IP addresses. Nodes behind NAT can still be reached. Everything is
 post-quantum, the key exchange and the signatures alike. It runs on Linux,
 macOS and Windows.
 
-This is a beta. Expect defects. Nobody outside the project has reviewed the
-cryptography yet. Do not use it for anything sensitive.
+This is a beta. Expect defects. Do not use it for anything sensitive.
 
 The protocol is described in [SPEC.md](SPEC.md).
 
