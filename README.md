@@ -7,8 +7,9 @@
 `antwire` is a small encrypted network that lives in your terminal. Every
 node can chat with other nodes, send them files and host a BBS room with
 ANSI art. Nodes find each other without any central server, like ants
-leaving trails for the rest of the colony. You see names and countries,
-not IP addresses. Nodes behind NAT can still be reached. Everything is
+leaving trails for the rest of the colony. You see names and countries
+instead of IP addresses. antwire is not an anonymity tool, see
+[Security](#security). Nodes behind NAT can still be reached. Everything is
 post-quantum, the key exchange and the signatures alike. It runs on Linux,
 macOS and Windows.
 
@@ -259,6 +260,9 @@ as a user behind NAT, through the teacher's computer.
   nothing carries it for them.
 * Every refusal looks the same and comes after a random delay. A caller
   cannot tell a no from an absence.
+* A node that others can reach from the internet becomes a router and its IP
+  address is public. Behind NAT it stays hidden until you accept a call or
+  visit a room.
 * A visit to a room shows the two IP addresses to each other, as visiting a
   web site does.
 * Remote rooms never write to your terminal directly. Their output is drawn
