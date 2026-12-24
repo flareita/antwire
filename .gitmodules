@@ -1,0 +1,3 @@
+[submodule "pheromone"]
+	path = pheromone
+	url = ../pheromone

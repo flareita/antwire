@@ -1,0 +1,7 @@
+/target
+# What visitors write in the example and test rooms
+/examples/*/data/
+/tests/room/data/*
+!/tests/room/data/.keep
+/dist
+TODO.md

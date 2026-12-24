@@ -1,0 +1,5 @@
+# One portable curve backend instead of the serial one plus AVX2 and
+# AVX-512 chosen at run time. A handshake does a few curve operations so
+# the speed does not matter and the program stays smaller.
+[build]
+rustflags = ["--cfg", 'curve25519_dalek_backend="serial"']

@@ -1,0 +1,3 @@
+Who approves the new authors, when moderated() is true in moderation.rhai.
+One fingerprint per line, with or without spaces. antwire id shows yours.
+Lines like these, that are no fingerprint, do not count.

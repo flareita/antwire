@@ -1,0 +1,64 @@
+antwire License
+
+Copyright (c) 2026 flare (antwire.flare.it). All rights reserved.
+
+antwire is proprietary software. Its source code may be published so that
+people can read it and check it. Publishing it does not make it open source
+and grants no right beyond those written here.
+
+1. What you may do
+
+   You may, free of charge:
+
+   * download antwire from its author and run it, unmodified, at home, at
+     school or inside a company
+   * read the source code to study it and to check its security
+   * build the unmodified source code for your own use
+   * write, change and share rooms of your own. They belong to you. You may
+     start from the rooms in the "examples" folder.
+
+2. What you may not do
+
+   Without written permission from the author you may not:
+
+   * change antwire or make works derived from it
+   * fork it or publish a copy of its source code, changed or not
+   * distribute, mirror, sell, rent or sublicense it, as source code or as a
+     program
+   * offer it as part of a paid product or service
+   * sell support for it
+   * use its source code, in whole or in part, in another program
+   * use the name antwire for another program or service, or remove the
+     copyright notices
+
+   Using antwire inside a company, for its own work, is allowed. Whoever
+   wants to sell it or to sell support for it needs a commercial license
+   from the author, through antwire.flare.it.
+
+3. Where the law or a hosting service says otherwise
+
+   Nothing here limits rights that the law gives you and that a license
+   cannot take away. If the source code is on a hosting service whose terms
+   let its users view or fork public repositories there, those terms apply
+   only as far as they must. They give no other right.
+
+4. Other people's software
+
+   pheromone, the protocol library, has its own license, Apache-2.0. The
+   other libraries that antwire uses keep theirs. This license does not
+   change them.
+
+5. End of the license
+
+   These permissions end at once if you break this license.
+
+6. Reports
+
+   Reports of defects and of security problems are welcome. Patches and
+   pull requests are not accepted.
+
+7. No warranty
+
+   ANTWIRE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. AS FAR AS THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM
+   OR DAMAGE THAT COMES FROM ANTWIRE OR FROM ITS USE.

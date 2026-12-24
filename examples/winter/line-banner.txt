@@ -1,0 +1,9 @@
+PAD> CALL WWLINE
+COM
+
+  ======================================================================
+   W I N T E R   W O N D E R L A N D S              C H A T   L I N E
+  ======================================================================
+   14 lines.  No public room: pick a number and talk in private.
+   Messages wait in the queue and come in when you stop typing.
+  ----------------------------------------------------------------------

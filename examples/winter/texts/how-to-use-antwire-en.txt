@@ -1,0 +1,99 @@
+How to use antwire, a quick guide in English
+
+antwire is a small program for chat, file transfers and BBS rooms between
+computers. Every connection is encrypted with a post-quantum key exchange.
+There is no central server: each computer is a node and nodes tell each
+other who is around.
+
+
+1. The first start
+
+  antwire id
+
+This creates your key and the configuration file and shows your name,
+your fingerprint and where the file is. Open the file and choose a name:
+
+  [node]
+  name = snowfox
+
+A name is one word of 3 to 16 characters: a-z, 0-9 and the dash.
+
+A new antwire.ini already lists a seed, a node that is always on and
+tells newcomers who is around:
+
+  [seeds]
+  1 = www.flare.it:11011
+
+Add more lines if you know other public nodes. After the first start
+antwire remembers the public nodes it met and needs the seeds only when
+none of them answers.
+
+
+2. The interface
+
+  antwire
+
+The home tab lists the nodes around you with their country. Your node
+keeps running while the interface is open.
+
+  Enter          chat with the selected node
+  Ctrl+B         visit its BBS room
+  F1             home
+  F2 to F9       the open tabs
+  Ctrl+N Ctrl+P  next and previous tab
+  F12            close a tab
+  Ctrl+Q         quit
+
+You can also type commands in any tab:
+
+  /chat snowfox    /bbs snowfox    /connect host:11011    /quit
+
+
+3. Chat and files
+
+Type and press Enter to chat. To send a file drop it on the window or type
+
+  /send photo.jpg
+
+The other side types /accept or /reject. Transfers resume where they
+stopped and every file is checked with SHA-256 before it is saved.
+Files land in the downloads folder set in the configuration.
+
+
+4. Trust
+
+The first time you talk to a node antwire shows its fingerprint. Compare
+it with the owner through another channel, a phone call for instance,
+then answer y. Later antwire warns you if the key behind a name changes.
+
+
+5. Hosting a BBS room
+
+Write a room in Rhai, a small script language, then set in the
+configuration
+
+  [bbs]
+  enabled = yes
+  path = /home/you/my-room
+
+and keep antwire or antwire serve running. Try a room on your own
+computer first with
+
+  antwire room /home/you/my-room
+
+
+6. Behind a router
+
+antwire finds out by itself whether others can reach you. Behind a home
+router you can forward the port 11011 to your computer. Behind a carrier
+NAT a node with a public address helps two nodes meet, then they talk
+directly. No traffic passes through it.
+
+
+7. Without the interface
+
+  antwire ants           the known nodes
+  antwire bbs snowfox    visit a room, F10 leaves
+  antwire serve          run without interface, for servers
+
+Chats and files need the interface.

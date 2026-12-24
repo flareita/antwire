@@ -1,0 +1,17 @@
+About Winter Wonderlands
+
+A small BBS in a cabin, somewhere in the snow. Grab a hot drink and stay
+as long as you like.
+
+  * The message board is for everyone. Start a topic or reply to one.
+    Be kind, the cabin is small.
+  * Changed your mind? Open the topic and press D to delete a message
+    of yours, or a whole topic you started.
+  * The library holds text files you can read here or download.
+  * Page the sysop from the main menu with one line. If the sysop is
+    at the keyboard they may invite you to a chat. Otherwise your line
+    waits in the mailbox and gets read later.
+
+This room is an example that comes with antwire. Its script is
+main.rhai, the picture is cabin.ans and the texts are plain files in
+the texts folder. Copy the folder and make it yours.

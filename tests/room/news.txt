@@ -1,0 +1,4 @@
+Welcome to the test room.
+
+This room is a plain folder with a Rhai script.
+Copy it, edit main.rhai and make it yours.

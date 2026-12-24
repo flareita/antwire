@@ -1,0 +1,5 @@
+antwire
+=======
+
+You downloaded this from a BBS room, ZMODEM style.
+The file was checked with SHA-256 before it was saved.
