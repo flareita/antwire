@@ -238,19 +238,8 @@ kind = room
 The teacher's computer runs `antwire` like the others. It becomes the router
 of the class because the others reach it on the local network.
 
-A teacher who wants no chats among the children gives them a script that
-starts the room server instead of the interface. `antwire serve` takes no
-chats, it only hosts the room:
-
-```sh
-#!/bin/sh
-# room.sh: share my room with the class
-exec antwire serve
-```
-
-On Windows the same goes in `room.bat` as `antwire serve`. antwire itself
-needs no administrator rights. The Windows firewall asks once whether
-antwire may receive connections. Allowing it can take an administrator
+antwire needs no administrator rights. On Windows the firewall asks once
+whether it may receive connections. Allowing it can take an administrator
 password. Allow it for private networks only. A computer that refuses works
 as a user behind NAT, through the teacher's computer.
 
